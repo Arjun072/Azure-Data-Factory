@@ -1,0 +1,24 @@
+{
+	"name": "DS_REST_Carts",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "LS_RESET_DummyJson",
+			"type": "LinkedServiceReference"
+		},
+		"parameters": {
+			"RelativeURL": {
+				"type": "string",
+				"defaultValue": "carts?limit=30&skip={offset}"
+			}
+		},
+		"annotations": [],
+		"type": "RestResource",
+		"typeProperties": {
+			"relativeUrl": {
+				"value": "@dataset().RelativeURL",
+				"type": "Expression"
+			}
+		},
+		"schema": []
+	}
+}
