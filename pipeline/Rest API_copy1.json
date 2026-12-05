@@ -106,7 +106,7 @@
 						"type": "DatasetReference",
 						"parameters": {
 							"FolderPath": {
-								"value": "@concat('dummyjson/products/', variables('v_LoadDate'))",
+								"value": "@concat('dummyjson/products/' variables('v_LoadDate'))",
 								"type": "Expression"
 							},
 							"FileName": "products.json"
